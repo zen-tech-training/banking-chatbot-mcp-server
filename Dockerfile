@@ -28,7 +28,8 @@ RUN pip install --no-cache-dir \
     duckduckgo-search
     
 # Copy application code
-COPY /app ./app/
+# COPY /app ./app/
+COPY . .
 
 # Expose application port
 EXPOSE 8001
