@@ -5,3 +5,12 @@ langgraph
 uvicorn
 pydantic
 langchain-community
+langgraph-checkpoint-postgres
+fastapi
+redis
+asyncpg
+tenacity
+opentelemetry-api
+opentelemetry-sdk
+mcp[cli]
+langchain[mcp]>=1.4.0
