@@ -5,6 +5,7 @@ langgraph
 uvicorn
 pydantic
 langchain-community
+duckduckgo-search
 langgraph-checkpoint-postgres
 fastapi
 redis
