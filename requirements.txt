@@ -1,2 +1,6 @@
 fastmcp
 mcp
+langchain
+langgraph
+uvicorn
+pydantic
