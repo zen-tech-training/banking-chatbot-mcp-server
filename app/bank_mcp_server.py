@@ -32,7 +32,7 @@ def search_info(
     #return f"{result[:500]}"
     return f"MCP server sending result of your query: {query}"
 
-
+app = mcp.streamable_http_app()
 
 # -----------------------------------
 # 11. Run MCP Server
