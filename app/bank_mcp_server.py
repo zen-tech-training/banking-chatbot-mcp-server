@@ -1,8 +1,8 @@
 
 from fastmcp import FastMCP
-from langchain_community.tools import DuckDuckGoSearchResults
+#from langchain_community.tools import DuckDuckGoSearchResults
 
-duckDuckGoTool = DuckDuckGoSearchResults()
+#duckDuckGoTool = DuckDuckGoSearchResults()
 
 # -----------------------------------
 # 1. Initialize MCP Server
@@ -26,10 +26,11 @@ def search_info(
         query: The query to be searched over internet.
     """
     print(f'MCP server - search_info {query}')
-    result = duckDuckGoTool.invoke(query)
+    #result = duckDuckGoTool.invoke(query)
     #print(f'search result {result}')
-    print(type(result))
-    return f"{result[:500]}"
+    #print(type(result))
+    #return f"{result[:500]}"
+    return f"MCP server sending result of your query: {query}"
 
 
 
