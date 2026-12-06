@@ -1,5 +1,4 @@
-
-from fastmcp import FastMCP
+from mcp.server.fastmcp import FastMCP
 #from langchain_community.tools import DuckDuckGoSearchResults
 
 #duckDuckGoTool = DuckDuckGoSearchResults()
