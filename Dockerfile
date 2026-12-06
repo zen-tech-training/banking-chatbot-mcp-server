@@ -34,4 +34,4 @@ COPY /app ./app/
 EXPOSE 8001
 
 # Run application
-CMD ["uvicorn", "bank_mcp_server:mcp", "--host", "0.0.0.0", "--port", "8001"]
+CMD ["uvicorn", "app.bank_mcp_server:app", "--host", "0.0.0.0", "--port", "8001"]
