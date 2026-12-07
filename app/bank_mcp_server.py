@@ -1,4 +1,4 @@
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 #from langchain_community.tools import DuckDuckGoSearchResults
 
 #duckDuckGoTool = DuckDuckGoSearchResults()
@@ -31,11 +31,11 @@ def search_info(
     #return f"{result[:500]}"
     return f"MCP server sending result of your query: {query}"
 
-app = mcp.streamable_http_app()
+app = mcp.http_app()
 
 # -----------------------------------
 # 11. Run MCP Server
 # -----------------------------------
 
 if __name__ == "__main__":
-    mcp.run(transport="streamable-http", host="0.0.0.0", port=8001)
+    mcp.run(transport="http", host="0.0.0.0", port=8001)
